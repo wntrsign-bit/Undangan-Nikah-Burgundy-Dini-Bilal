@@ -36,6 +36,21 @@
         /* =========================================
            2. SECTION & VIDEO BACKGROUND (TANPA POTONG RASIO)
            ========================================= */
+        /* Audit jarak antar-section (hapus setelah dicek) */
+section,
+section .video-wrap,
+section .content {
+    min-height: 0 !important;
+    height: auto !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+}
+
+section {
+    padding-top: 24px !important;
+    padding-bottom: 24px !important;
+    outline: 2px dashed rgba(128, 0, 32, 0.35);
+}
         section {
             position: relative;
             width: 100%;
