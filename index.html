@@ -252,67 +252,7 @@
 #gift.gift-shift-up .content-top {
     margin-top: 0;
 }
-      @media (max-width: 768px) {
-    html, body {
-        overflow-x: hidden;
-    }
-
-    body.locked {
-        height: auto;
-        min-height: 100dvh;
-        overflow: hidden;
-    }
-
-    section {
-        min-height: auto;
-        height: auto;
-        padding: 36px 14px 96px;
-        justify-content: flex-start;
-    }
-
-    section#cover {
-        min-height: 100dvh;
-        justify-content: center;
-    }
-
-    .content,
-    #rsvp.rsvp-shift-up .content,
-    #gift.gift-shift-up .content {
-        min-height: auto;
-        height: auto;
-        max-width: 100%;
-        padding: 16px 12px;
-        justify-content: flex-start;
-        gap: 10px;
-    }
-
-    .content-top,
-    .content-bottom {
-        margin-top: 0;
-        padding-top: 0;
-    }
-
-    .bg-video {
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-    /* Cegah teks/elemen menimpa ikon di Wedding Gift */
-    #gift img,
-    #gift svg {
-        position: relative;
-        z-index: 2;
-        max-width: 110px;
-        height: auto;
-        margin: 8px auto;
-    }
-
-    #rsvp-list {
-        max-height: 240px;
-        overflow-y: auto;
-    }
-      }
+      
     </style>
   
 </head>
@@ -595,7 +535,6 @@ async function toggleMusic() {
  const rsvpList = document.getElementById('rsvp-list');
 const STORAGE_KEY = 'rsvp_ucapan_list';
 
-        
 function renderUcapan(data) {
     const card = document.createElement('div');
     card.className = 'rsvp-card';
